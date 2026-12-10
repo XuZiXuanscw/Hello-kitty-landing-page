@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kick it with Kitty · PUMA × Hello Kitty and Friends Kids</title>
+  <meta name="description" content="PUMA × Hello Kitty and Friends kids' sneakers. Easy to wear, built to last and cloud soft — made for little feet with big adventures." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600&family=Inter:ital,wght@0,400;0,600;1,300&family=Rokkitt:ital,wght@0,400;0,600;0,800;1,300&family=Rubik+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- glitter that follows the cursor -->
+  <canvas id="glitter" aria-hidden="true"></canvas>
+
+  <!-- intro splash -->
+  <div id="intro" aria-hidden="true">
+    <img class="intro-bow" src="assets/logo-hellokitty.png" alt="" />
+    <p class="intro-text">Kick it with Kitty</p>
+  </div>
+
+  <div id="progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header">
+    <nav class="nav nav-left" aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="#shop">Shop</a>
+    </nav>
+    <a class="brand" href="#top" aria-label="PUMA × Hello Kitty and Friends — back to top">
+      <img src="assets/logo-puma.png" alt="PUMA" class="brand-puma" />
+      <span class="brand-x" aria-hidden="true">×</span>
+      <img src="assets/logo-hellokitty.png" alt="Hello Kitty and Friends" class="brand-kitty" />
+    </a>
+    <nav class="nav nav-right" aria-label="Secondary">
+      <a href="#reviews">Reviews</a>
+      <button class="bag" id="bag" aria-label="Shopping bag, 0 items">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <span class="bag-count" id="bagCount">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="floaties" aria-hidden="true"></div>
+
+      <div class="hero-copy">
+        <h1 class="hero-title" aria-label="Kick it with Kitty">
+          <span class="word">Kick it</span>
+          <span class="word">with</span>
+          <span class="word">Kitty</span>
+        </h1>
+        <div class="hero-sub">
+          <img class="hero-logos reveal" src="assets/logos.png" alt="" aria-hidden="true" />
+          <div>
+            <p class="hero-lede reveal">Sparkly, comfy sneakers for little feet with big adventures — from toddler first-steps to playground pros.</p>
+            <div class="hero-actions reveal">
+              <a class="btn btn-sky" href="#features">Explore more!</a>
+              <a class="btn btn-ghost" href="#shop">Shop the pairs</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-shoes" id="heroShoes">
+        <button class="hero-shoe hs-magenta" data-shoe="0" aria-label="See the Carina 3.0 Sneaker">
+          <img src="assets/shoe-magenta.webp" alt="White Carina 3.0 sneaker with a magenta sole and Hello Kitty holding a heart" />
+        </button>
+        <button class="hero-shoe hs-beige" data-shoe="2" aria-label="See the Easy Rider Sneaker">
+          <img src="assets/shoe-beige.webp" alt="Cream Easy Rider sneaker with a Hello Kitty and Friends print" />
+        </button>
+        <button class="hero-shoe hs-pink" data-shoe="1" aria-label="See the Palermo Sneaker">
+          <img src="assets/shoe-pink.webp" alt="Mauve Palermo sneaker with a Hello Kitty charm and beaded heart" />
+        </button>
+      </div>
+
+      <a class="scroll-hint" href="#features" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Easy wear ✿ Built to last ✿ Cloud soft soles ✿ Hello Kitty ✿ Kuromi ✿ Cinnamoroll ✿ My Melody ✿ </span>
+        <span>Easy wear ✿ Built to last ✿ Cloud soft soles ✿ Hello Kitty ✿ Kuromi ✿ Cinnamoroll ✿ My Melody ✿ </span>
+      </div>
+    </div>
+
+    <div class="mid" id="mid">
+      <!-- FEATURES / CONTENT PILLARS -->
+      <section class="features" id="features">
+        <h2 class="section-title reveal">Why little feet love them</h2>
+        <p class="section-sub reveal">Hover or tap a friend to find out more!</p>
+
+        <div class="pillars">
+          <article class="pillar" style="--c:#bb8cdf; --tilt:-3deg" tabindex="0">
+            <div class="pillar-bg"></div>
+            <img class="pillar-char" src="assets/kuromi.png" alt="Kuromi" />
+            <h3>Easy wear</h3>
+            <div class="pillar-more">
+              <p>Zero-fuss mornings with easy-on tabs and no-tie laces. No stress!</p>
+              <p class="fact">Fun fact: Kuromi is a cool, independent girl who loves being her own boss!</p>
+            </div>
+          </article>
+
+          <article class="pillar" style="--c:#96aee1; --tilt:2deg" tabindex="0">
+            <div class="pillar-bg"></div>
+            <img class="pillar-char" src="assets/cinnamoroll.png" alt="Cinnamoroll" />
+            <h3>Built to last</h3>
+            <div class="pillar-more">
+              <p>Adventure-ready construction that survives mud, slides and miles of play.</p>
+              <p class="fact">Fun fact: Cinnamoroll is resilient and strong — he uses his big ears to fly high!</p>
+            </div>
+          </article>
+
+          <article class="pillar" style="--c:#d48687; --tilt:-1.5deg" tabindex="0">
+            <div class="pillar-bg"></div>
+            <img class="pillar-char" src="assets/mymelody.png" alt="My Melody" />
+            <h3>Cloud soft soles</h3>
+            <div class="pillar-more">
+              <p>High-impact “Marshmallow Foam” to protect and support growing feet.</p>
+              <p class="fact">Fun fact: My Melody is so soft and kind, like a warm hug for all her friends.</p>
+            </div>
+          </article>
+        </div>
+
+        <a class="btn btn-sky btn-center reveal" href="#shop">Explore more!</a>
+      </section>
+
+      <!-- SHOP CAROUSEL -->
+      <section class="shop" id="shop" aria-roledescription="carousel" aria-label="Sneaker collection">
+        <div class="shop-tint" id="shopTint"></div>
+        <h2 class="section-title reveal">Pick your pair</h2>
+        <p class="section-sub reveal">Tap a shoe on the side, use the arrows, or swipe.</p>
+
+        <div class="stage" id="stage" tabindex="0">
+          <button class="arrow arrow-prev" id="prev" aria-label="Previous shoe">‹</button>
+
+          <button class="slot" data-i="0" aria-label="Carina 3.0 Sneaker">
+            <img src="assets/shoe-magenta.webp" alt="Carina 3.0 Sneaker (Toddler)" />
+          </button>
+          <button class="slot" data-i="1" aria-label="Palermo Sneaker">
+            <img src="assets/shoe-pink.webp" alt="Palermo Sneaker (Youth)" />
+          </button>
+          <button class="slot" data-i="2" aria-label="Easy Rider Sneaker">
+            <img src="assets/shoe-beige.webp" alt="Easy Rider Sneaker (Toddler)" />
+          </button>
+
+          <button class="arrow arrow-next" id="next" aria-label="Next shoe">›</button>
+        </div>
+
+        <div class="dots" id="dots" role="tablist" aria-label="Choose a shoe"></div>
+
+        <div class="card" id="card" aria-live="polite">
+          <div class="card-swatch">
+            <img id="cardThumb" src="assets/thumb-magenta.webp" alt="" />
+          </div>
+          <div class="card-body">
+            <h3 id="cardName">Carina 3.0 Sneaker (Toddler)</h3>
+            <p class="card-desc" id="cardDesc"></p>
+            <div class="sizes" id="sizes" role="radiogroup" aria-label="Size (EU)"></div>
+            <div class="card-foot">
+              <span class="price" id="cardPrice">S$50</span>
+              <button class="btn btn-pink add" id="addBtn">Add to bag</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- QUOTE -->
+    <section class="quote" id="quote">
+      <div class="sparkle-field" aria-hidden="true"></div>
+      <blockquote>
+        <p class="quote-line" id="quoteLine">Small steps lead to big smiles!</p>
+        <cite>— Hello Kitty</cite>
+      </blockquote>
+      <a class="btn btn-teal to-top" href="#top">back to top!</a>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="reviews" id="reviews">
+      <div class="cloud-wrap" aria-hidden="true"><img class="cloud" src="assets/reviews-cloud.svg" alt="" /></div>
+      <div class="reviews-inner">
+        <h2 class="section-title reveal">Happy feet, happy parents</h2>
+        <div class="review-viewport">
+          <button class="arrow r-prev" id="rPrev" aria-label="Previous review">‹</button>
+          <div class="review-window"><div class="review-track" id="reviewTrack"></div></div>
+          <button class="arrow r-next" id="rNext" aria-label="Next review">›</button>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <nav class="footer-links" aria-label="Footer">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms and Conditions</a>
+          <a href="#">About Us</a>
+          <a href="#">Contact Us</a>
+          <a href="#">Help Centre</a>
+        </nav>
+        <p>© 2026 SANRIO CO., LTD. All Rights Reserved | Site by XZX</p>
+      </footer>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
