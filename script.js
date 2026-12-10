@@ -4,7 +4,6 @@
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const finePointer = matchMedia("(pointer: fine)").matches;
 
   /* ---------------- data ---------------- */
   const SHOES = [
@@ -226,23 +225,8 @@
   }, { rootMargin: "-45% 0px -50% 0px" });
   ["features", "shop", "reviews"].forEach((id) => navIO.observe(document.getElementById(id)));
 
-  /* ---------------- hero parallax ---------------- */
-  const hero = $("#hero");
+  /* ---------------- hero shoes ---------------- */
   const heroShoes = $$(".hero-shoe");
-  if (finePointer && !reduceMotion) {
-    hero.addEventListener("pointermove", (e) => {
-      const r = hero.getBoundingClientRect();
-      const nx = (e.clientX - r.left) / r.width - 0.5;
-      const ny = (e.clientY - r.top) / r.height - 0.5;
-      heroShoes.forEach((s, i) => {
-        const depth = (i + 1) * 14;
-        s.style.setProperty("--px", -nx * depth + "px");
-        s.style.setProperty("--py", -ny * depth + "px");
-      });
-      $(".hero-logos").style.translate = `${nx * 12}px ${ny * 12}px`;
-    });
-    hero.addEventListener("pointerleave", () => heroShoes.forEach((s) => { s.style.setProperty("--px", "0px"); s.style.setProperty("--py", "0px"); }));
-  }
   heroShoes.forEach((s) =>
     s.addEventListener("click", (e) => {
       burst(e.clientX, e.clientY, 8);

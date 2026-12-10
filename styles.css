@@ -52,11 +52,6 @@ button { font: inherit; color: inherit; }
 }
 #intro.out { clip-path: circle(0% at 50% 50%); pointer-events: none; }
 .intro-bow { width: min(260px, 60vw); animation: bowPop 1s var(--ease-bounce) both; }
-.intro-text {
-  margin: 0; font-family: var(--f-display); font-size: clamp(28px, 5vw, 48px);
-  animation: rise .7s .45s var(--ease-bounce) both;
-  text-shadow: 0 3px 0 rgba(180, 90, 110, .35);
-}
 @keyframes bowPop {
   0% { transform: scale(0) rotate(-30deg); }
   60% { transform: scale(1.12) rotate(6deg); }
@@ -174,7 +169,6 @@ button { font: inherit; color: inherit; }
 
 .hero-sub { display: flex; gap: clamp(18px, 2.5vw, 34px); align-items: center; margin-top: 30px; }
 .hero-logos { flex: 0 0 auto; width: clamp(90px, 9vw, 130px); opacity: .9; }
-.loaded .hero-logos.in { animation: bob 5s 2s ease-in-out infinite; }
 
 .hero-shoes { position: relative; z-index: 2; min-height: 520px; perspective: 1000px; }
 .hero-shoe {
@@ -185,13 +179,15 @@ button { font: inherit; color: inherit; }
 .hero-shoe img { width: 100%; filter: drop-shadow(0 30px 28px rgba(110, 50, 80, .35)); transition: transform .5s var(--ease-bounce); }
 .hero-shoe:hover img, .hero-shoe:focus-visible img { transform: translateY(-24px) rotate(-6deg) scale(1.06); }
 .hero-shoe:hover { z-index: 5; }
-.hs-magenta { width: 42%; left: 0; top: 2%; z-index: 1; }
-.hs-beige { width: 50%; left: 27%; top: 6%; z-index: 2; }
-.hs-pink { width: 52%; left: 52%; top: 18%; z-index: 3; }
-.loaded .hero-shoe { animation: shoeIn 1s var(--ease-bounce) forwards, float 6s ease-in-out infinite; }
-.loaded .hs-magenta { animation-delay: .9s, 1.9s; }
-.loaded .hs-beige { animation-delay: 1.05s, 2.6s; }
-.loaded .hs-pink { animation-delay: 1.2s, 3.2s; }
+/* three equal shoes, evenly spaced: same width, same step left and down */
+.hero-shoe { width: 46%; }
+.hs-magenta { left: 0; top: 2%; z-index: 1; }
+.hs-beige { left: 27%; top: 10%; z-index: 2; }
+.hs-pink { left: 54%; top: 18%; z-index: 3; }
+.loaded .hero-shoe { animation: shoeIn 1s var(--ease-bounce) forwards; }
+.loaded .hs-magenta { animation-delay: .9s; }
+.loaded .hs-beige { animation-delay: 1.05s; }
+.loaded .hs-pink { animation-delay: 1.2s; }
 .hero-shoe { translate: var(--px) var(--py); }
 @keyframes shoeIn {
   from { opacity: 0; transform: translateY(120px) rotate(18deg) scale(.6); }

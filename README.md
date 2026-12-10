@@ -5,9 +5,9 @@ An interactive, animated landing page for the PUMA × Hello Kitty and Friends ki
 Open `index.html` in a browser — no build step needed. Plain HTML, CSS and JavaScript.
 
 ## What's interactive
-- **Intro splash** with a popping bow (click to skip).
+- **Intro splash** with the Hello Kitty logo popping in (click to skip).
 - **Glitter cursor trail** and sparkle bursts on click.
-- **Hero**: letter-by-letter bouncing headline (hover a letter to wobble it), floating shoes with mouse parallax; clicking a shoe opens it in the shop carousel.
+- **Hero**: letter-by-letter bouncing headline (hover a letter to wobble it), three evenly spaced shoes that lift on hover; clicking a shoe opens it in the shop carousel.
 - **Scrapbook marquee** strip of features and characters.
 - **Feature cards** (Kuromi, Cinnamoroll, My Melody): slightly tilted stickers that straighten, hop and reveal the benefit and a fun fact on hover / tap / keyboard focus.
 - **Shoe carousel**: click the side shoes, use the arrows, dots, keyboard ← → or swipe. The background tint, product card, price counter and size list change for each shoe.
